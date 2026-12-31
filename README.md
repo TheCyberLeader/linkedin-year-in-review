@@ -2,7 +2,7 @@
 
 Turn your own LinkedIn analytics into an animated year in review card: a 9-second video and a still image, sized for a LinkedIn post.
 
-**It runs on your computer. Nothing to install, nothing uploaded, nothing to pay for.** You download this folder, open one file in your browser, and add your own LinkedIn export. No network connectivity required.
+**It runs on your computer. Nothing to install, nothing uploaded, nothing to pay for.** You download this folder, open one file in Chrome or Edge, and add your own LinkedIn export. You'll need an internet connection to download the folder and get your export from LinkedIn. After that, the card creation happens completely offline.
 
 ![Sample card with made-up data](sample/sample-card.png)
 
