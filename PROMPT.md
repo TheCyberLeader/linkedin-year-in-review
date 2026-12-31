@@ -1,12 +1,12 @@
-# Prompts for Claude
+# Prompts for your AI assistant
 
-These are optional. You can build a card without them, and then nothing leaves your computer.
+These are optional. You can build a card without them, and then nothing leaves your computer. Use the tool of your choice. The examples use Claude, and other tools haven't been tested.
 
-> Files you attach to a Claude chat are sent to Anthropic and handled under your Claude account's privacy settings. Prompt 1 uses your LinkedIn data. Prompt 2 uses only this project's code.
+> Files you attach to an AI chat are sent to the company that runs it and handled under your privacy settings there. For Claude, that's Anthropic. Prompt 1 uses your LinkedIn data. Prompt 2 uses only this project's code.
 
 ## Prompt 1: check my numbers and write the words
 
-Start a new chat at [claude.ai](https://claude.ai). Attach your analytics export (the file whose name starts with `AggregateAnalytics`). If you want topic percentages, also attach `Shares.csv`. Fill in the brackets and paste this:
+Start a new chat in your assistant, for example at [claude.ai](https://claude.ai). It needs to be able to open spreadsheets. Attach your analytics export (the file whose name starts with `AggregateAnalytics`). If you want topic percentages, also attach `Shares.csv`. Fill in the brackets and paste this:
 
 ```
 Help me prepare my LinkedIn year in review card.
@@ -70,11 +70,11 @@ the keys in postTitles.
 rankBy is "impressions" or "engagements". Colors are six-digit hex codes.
 ```
 
-Copy the JSON block into step 3 of the builder page and press **Use these settings**. The builder reads your numbers from the export itself, so check that its table matches Claude's.
+Copy the JSON block into step 3 of the builder page and press **Use these settings**. The builder reads your numbers from the export itself, so check that its table matches your assistant's.
 
 ## Prompt 2: change the design
 
-Download this repo and attach `docs/app.js` to a chat, or open the repo in Claude Code, and paste this:
+Download this repo and attach `docs/app.js` to a chat, or open the repo in a coding tool such as Claude Code, and paste this:
 
 ```
 This script draws an animated LinkedIn year in review card. Change the card's

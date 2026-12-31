@@ -58,21 +58,21 @@ To keep your wording for next time, press **Save my settings to a file**. You ca
 
 - **Colors:** use the choices in the page.
 - **Your own color pairs, wording or layout:** open `docs/app.js` in a text editor. The color pairs are in `PRESETS`, and the card is drawn in `build()`.
-- **With Claude:** use the second prompt in [PROMPT.md](PROMPT.md). It needs only this project's code, not your data. With Claude Code, open this folder and ask. [CLAUDE.md](CLAUDE.md) tells it how the page works.
+- **With an AI assistant:** use the second prompt in [PROMPT.md](PROMPT.md) with the tool of your choice. It needs only this project's code, not your data. In a coding tool such as Claude Code, open this folder and ask. [CLAUDE.md](CLAUDE.md) explains how the page works, and Claude Code reads it automatically.
 
-## Optional: ask Claude to help with the words
+## Optional: use an AI assistant to help with the words
 
-You don't need Claude to make a card. It can help you write a tagline, titles and a caption, and work out your topic percentages. Its free plan is enough to try it.
+You don't need AI to make a card. An assistant can help you write a tagline, titles and a caption, and work out your topic percentages. Use the tool of your choice. The examples here use Claude, which is what this project was built with. Other tools haven't been tested.
 
-> **This is the one step where your data leaves your computer.** Files you attach to a Claude chat are sent to Anthropic and handled under your Claude account's privacy settings. Skip this section if you want everything to stay on your machine.
+> **This is the one step where your data leaves your computer.** Files you attach to an AI chat are sent to the company that runs it and handled under your privacy settings there. For Claude, that's Anthropic. Skip this section if you want everything to stay on your machine.
 
-Copy the first prompt in [PROMPT.md](PROMPT.md) into Claude and attach your export. Claude ends with a settings block that you paste into step 3 of the page.
+Copy the first prompt in [PROMPT.md](PROMPT.md) into your assistant and attach your export. It should end with a settings block that you paste into step 3 of the page.
 
-For topic percentages, Claude also needs the text of your posts:
+For topic percentages, your assistant also needs the text of your posts:
 
 1. On LinkedIn, go to **Settings & Privacy**, then **Data privacy**, then **Get a copy of your data**, and request the larger archive.
 2. When LinkedIn emails you that it's ready, download it and take out `Shares.csv`.
-3. Give Claude **only `Shares.csv`**. The rest of the archive includes your private messages and contacts.
+3. Give your assistant **only `Shares.csv`**. The rest of the archive includes your private messages and contacts.
 
 ## Privacy and security
 
@@ -89,7 +89,7 @@ For topic percentages, Claude also needs the text of your posts:
 | New followers | Sum of daily new followers, shown as a running total |
 | Engagements | Sum of daily engagements, shown as a running total |
 | Top two posts | The TOP POSTS sheet, only posts published in the period |
-| Topics, titles, tagline | You, or Claude with your approval |
+| Topics, titles, tagline | You, or an AI assistant with your approval |
 
 Nothing is estimated. Missing days are reported and left out. LinkedIn's file sometimes has negative daily engagements without saying why. They are included, so that line can dip.
 
