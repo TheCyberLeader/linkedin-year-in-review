@@ -305,7 +305,7 @@ $('preset').onchange=()=>{const p=PRESETS[$('preset').value];if(p){[S.background
 $('apply').onclick=()=>{try{
   const t=$('json').value,a=t.indexOf('{'),b=t.lastIndexOf('}');if(a<0||b<a)throw Error('Paste the whole settings block, from { to }.');
   if(data.sample){$('jsonmsg').innerHTML=note('Add your analytics export in step 1 first. The card is still showing made-up sample data.');return}
-  let o;try{o=JSON.parse(t.slice(a,b+1))}catch{throw Error('That settings block is not valid JSON. Ask Claude to send it again as valid JSON.')}
+  let o;try{o=JSON.parse(t.slice(a,b+1))}catch{throw Error('That settings block is not valid JSON. Ask your assistant to send it again as valid JSON.')}
   applySettings(o);fillForm();show();play();$('jsonmsg').innerHTML=note('Settings added. Check the card.');
 }catch(x){$('jsonmsg').innerHTML=note(x.message,1)}};
 $('save').onclick=()=>{const{photo,...o}=S;save(new Blob([JSON.stringify(o,null,2)],{type:'application/json'}),'my-settings.json')};

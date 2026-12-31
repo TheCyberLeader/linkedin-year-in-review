@@ -28,7 +28,7 @@ This is a static page with no backend, no sign-in, no analytics and no dependenc
 
 **Out of scope:**
 - Server-side attacks and sign-in bypass (there is no server or sign-in)
-- What a person chooses to share with Claude or post on LinkedIn
+- What a person chooses to share with an AI assistant or post on LinkedIn
 - A computer or browser that is already compromised
 
 ---
