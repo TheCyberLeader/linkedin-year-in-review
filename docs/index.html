@@ -1,0 +1,52 @@
+<!DOCTYPE html>
+<html lang="en"><head><meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<!-- Only this page's own files may load, and no connections are allowed. -->
+<meta http-equiv="Content-Security-Policy" content="default-src 'none'; script-src 'self'; style-src 'self'; img-src 'self' data: blob:; font-src 'self'">
+<meta name="referrer" content="no-referrer">
+<title>LinkedIn year in review builder</title>
+<link rel="stylesheet" href="style.css">
+</head><body>
+<main>
+<div>
+<h1>Build your LinkedIn year in review</h1>
+<p>Add your own LinkedIn analytics file and get a video and an image to post. This page runs on your computer and works offline. Nothing is uploaded.</p>
+
+<h2>1. Add your analytics export</h2>
+<p class="muted">On LinkedIn, on a computer: Post impressions, choose 365 days, Export. The file name starts with AggregateAnalytics.</p>
+<label for="xlsx">Analytics export (.xlsx)</label><input id="xlsx" type="file" accept=".xlsx">
+<div id="notes" aria-live="polite"></div>
+<table id="checks" aria-label="Numbers found in your export"></table>
+
+<h2>2. Make it yours</h2>
+<label for="photo">Photo</label><input id="photo" type="file" accept="image/*">
+<div class="row" id="crop" hidden><div><label for="zoom">Photo zoom</label><input id="zoom" type="range" min="1" max="3" step=".02" value="1"></div><div><label for="py">Photo up or down</label><input id="py" type="range" min="0" max="1" step=".01" value=".5"></div></div>
+<div class="row"><div><label for="name">Name</label><input id="name" type="text"></div><div><label for="credentials">Letters after your name</label><input id="credentials" type="text"></div></div>
+<label for="headline">Short headline</label><input id="headline" type="text">
+<label for="tagline">Tagline</label><input id="tagline" type="text">
+<div class="row"><div><label for="t0" id="l0">Title for top post 1</label><input id="t0" type="text"></div><div><label for="t1" id="l1">Title for top post 2</label><input id="t1" type="text"></div></div>
+<label for="rankBy">Choose top posts by</label><select id="rankBy"><option value="impressions">Impressions</option><option value="engagements">Engagements</option></select>
+<label for="topics">Topics, one per line, up to six (for example: Leadership, 40)</label><textarea id="topics"></textarea>
+<div id="topicmsg"></div>
+<div class="row"><div><label for="heading">Line above your name</label><input id="heading" type="text"></div><div><label for="footer">Source line at the bottom</label><input id="footer" type="text"></div></div>
+<label for="preset">Colors</label><select id="preset"></select>
+<div class="row"><div><label for="background">Background</label><input id="background" type="color"></div><div><label for="accent">Accent</label><input id="accent" type="color"></div></div>
+<div id="colormsg"></div>
+
+<h2>3. Use Claude's suggestions <span class="muted">(optional)</span></h2>
+<p class="muted">You don't need this step. If you used the prompt in PROMPT.md, paste the settings block Claude gave you here. Files you attach to a Claude chat leave your computer and go to Anthropic. This page sends nothing.</p>
+<label for="json">Settings block</label><textarea id="json" spellcheck="false" placeholder='{ "name": "...", "tagline": "..." }'></textarea>
+<div class="btns"><button id="apply" type="button">Use these settings</button><button id="save" type="button">Save my settings to a file</button></div>
+<div id="jsonmsg" aria-live="polite"></div>
+</div>
+
+<div class="preview">
+<svg id="card" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1080 1350" role="img"></svg>
+<div class="btns"><button id="replay" type="button">Replay</button><button id="png" type="button">Download image</button><button id="mp4" type="button" class="main">Download video</button></div>
+<div id="status" role="status"></div>
+</div>
+</main>
+<script src="font.js"></script>
+<script src="sample.js"></script>
+<script src="app.js"></script>
+</body></html>

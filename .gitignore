@@ -1,0 +1,20 @@
+# Your own LinkedIn data and photos must never be committed.
+*.xlsx
+*.xls
+*.csv
+*.zip
+*.jpg
+*.jpeg
+*.heic
+*.png
+*.mp4
+my-settings*.json
+my-data/
+
+# The made-up sample is the only exception.
+!sample/sample-analytics.xlsx
+!sample/sample-card.png
+!sample/sample-card.mp4
+
+.DS_Store
+.env*

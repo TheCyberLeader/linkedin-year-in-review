@@ -1,0 +1,40 @@
+{
+  "name": "Sam Sample",
+  "credentials": "",
+  "headline": "A made-up person with made-up numbers",
+  "tagline": "A year of small steps, shared out loud.",
+  "rankBy": "impressions",
+  "topics": [
+    {
+      "name": "Leadership",
+      "percent": 30
+    },
+    {
+      "name": "Career advice",
+      "percent": 24
+    },
+    {
+      "name": "Team culture",
+      "percent": 18
+    },
+    {
+      "name": "Remote work",
+      "percent": 12
+    },
+    {
+      "name": "Books & learning",
+      "percent": 10
+    },
+    {
+      "name": "Volunteering",
+      "percent": 6
+    }
+  ],
+  "postTitles": {
+    "https://www.linkedin.com/feed/update/sample-post-01": "What I learned from my first year managing a team",
+    "https://www.linkedin.com/feed/update/sample-post-02": "Five questions I ask in every interview"
+  },
+  "footer": "Sample card with made-up data",
+  "background": "#1d3d5e",
+  "accent": "#e8c898"
+}
