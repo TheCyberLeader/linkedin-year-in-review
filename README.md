@@ -26,7 +26,7 @@ The 365 days end today, so export on January 1 or soon after to cover a full cal
 2. Unzip the file.
 3. Open the `docs` folder and double-click `index.html`. If it opens in another browser, open it in Chrome or Edge instead.
 
-You'll see a sample card. From here on you can turn off your internet if you like.
+You'll see a sample card.
 
 ### 3. Add your export
 
